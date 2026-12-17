@@ -1,0 +1,5 @@
+# Python 3.10+
+# Compatible-range declarations; resolve and lock exact versions before deployment.
+uagents>=0.22,<1
+uagents-core>=0.3,<1
+pytest>=8,<10
